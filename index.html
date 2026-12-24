@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DRIFT//ZERO — Orbital Salvage</title><link rel="stylesheet" href="pilot.css"></head>
+<body><canvas id="space"></canvas><div id="shade"></div>
+<main id="menu">
+<div class="brand"><i></i> ORBITAL SALVAGE <b> / </b> HALCYON</div>
+<h1>DRIFT<span>//</span>ZERO</h1><div id="nav"></div>
+<footer><b>◈</b> KESTREL &nbsp; · &nbsp; SALVAGE DIVISION &nbsp; / &nbsp; 09</footer>
+<aside><span>HALCYON · LOW ORBIT</span><strong>PERIGEE &nbsp; 408 KM</strong></aside>
+</main>
+<div id="hud" hidden>
+<div id="jet"></div><svg id="canopy" preserveAspectRatio="none" viewBox="0 0 1200 750" aria-hidden="true"><defs><linearGradient id="frame" x2="0" y2="1"><stop stop-color="#101820"/><stop offset=".5" stop-color="#283743"/><stop offset="1" stop-color="#06090e"/></linearGradient></defs>
+<g fill="url(#frame)" stroke="#45545d" stroke-width="2">
+<path d="M-10 430 L96 625 400 676 458 760H-10Z M1210 430 L1104 625 800 676 742 760H1210Z"/>
+<path d="M-5 0H251L108 28 0 132Z M1205 0H949L1092 28 1200 132Z"/>
+</g><path fill="#050b10" stroke="#76939c" d="M0 621H310L405 656H795L890 621H1200V755H0Z"/>
+<path d="M15 629H292L366 657M1185 629H908L834 657" fill="none" stroke="#f97232" stroke-width="3"/>
+</svg>
+<section id="mission"><small id="sector"></small><strong id="objective"></strong><span id="tip"></span></section>
+<div id="right"><button id="pause" aria-label="Pause">Ⅱ</button><small id="points"></small><div id="cargo"></div></div>
+<div id="brackets"></div><canvas id="guide"></canvas><button id="marker"></button><div id="compass"></div>
+<div id="target"></div><div id="cross"></div><div id="toast" role="status"></div><div id="warning"></div>
+<div id="gauges"></div><div id="velocity"></div><div id="tools"></div>
+<div id="helpbar"></div><div id="hit"></div></div>
+<section id="film" hidden><strong>HALCYON &nbsp; / &nbsp; ORBIT CLEARED</strong><button id="skip">SKIP ↵</button></section><dialog id="panel"></dialog><div id="loading">INITIALIZING FLIGHT SYSTEMS</div>
+<script src="three.min.js"></script><script src="textures.js"></script><script src="detail.js"></script><script src="surface.js"></script><script src="orbit.js"></script>
+<script src="tug.js"></script><script src="cargo.js"></script>
+<script src="sound.js"></script><script src="flight.js"></script><script src="missions.js"></script><script src="sectors.js"></script><script src="systems.js"></script><script src="guidance.js"></script><script src="pilot.js"></script></body></html>
+
